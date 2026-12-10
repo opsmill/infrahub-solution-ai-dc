@@ -11,7 +11,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "infrahub-sdk[all]>=1.24.0",
+    "infrahub-sdk[all]>=1.25.0",
     # Also selects the base image `inv build` builds FROM, via tasks.py.
     "infrahub-testcontainers>=1.12.5",
     "invoke>=2.2.0",
