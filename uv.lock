@@ -605,7 +605,7 @@ requires-dist = [{ name = "httpx", specifier = ">=0.28.1" }]
 [package.metadata.requires-dev]
 dev = [
     { name = "infrahub-sdk", extras = ["all"], specifier = ">=1.24.0" },
-    { name = "infrahub-testcontainers", specifier = ">=1.12.6" },
+    { name = "infrahub-testcontainers", specifier = ">=1.12.7" },
     { name = "invoke", specifier = ">=2.2.0" },
     { name = "mypy", specifier = ">=2.3.1" },
     { name = "pytest", specifier = ">=8.4.1" },
@@ -618,7 +618,7 @@ dev = [
 
 [[package]]
 name = "infrahub-testcontainers"
-version = "1.12.6"
+version = "1.12.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
@@ -628,9 +628,9 @@ dependencies = [
     { name = "pytest" },
     { name = "testcontainers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/35/38/d701c1d85c333042e0651f3daf56ede398f1845ac0e035a81b92f617e9b9/infrahub_testcontainers-1.12.6.tar.gz", hash = "sha256:0c0e46ff023e3f548b272190ecbe28bbe0279d05ae47edb3e156387db733dc9e", size = 23369, upload-time = "2026-12-14T14:30:10.794Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a3/51/72e43a69b6f06d9b1b5d1439409959bdfba13d37817ac8fad5d309a9ec31/infrahub_testcontainers-1.12.7.tar.gz", hash = "sha256:0e78dfd3f83de35c2878ef94f4dd0d2939627368c4ed5bd20dbc3fd6eec5046d", size = 23370, upload-time = "2026-12-17T14:06:17.461Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2f/eb/e88f300b929f7cb4bcca53da0da87685b38aafe129552b99073281fa04ba/infrahub_testcontainers-1.12.6-py3-none-any.whl", hash = "sha256:6add006e09d86a2b8a988f65ea4c0c9e747633c616df77cd99f8a14e42bd7848", size = 30042, upload-time = "2026-12-14T14:30:09.67Z" },
+    { url = "https://files.pythonhosted.org/packages/21/e3/1bde8383ce5d1c7d80d0cf55af1a57ca9129ef873e8c0dbaef3822f87a8f/infrahub_testcontainers-1.12.7-py3-none-any.whl", hash = "sha256:8e1a680abe1ae295ee3cf7f183dc9d859f4a71b8e3fd12e2f8b3f7a7bed90d18", size = 30043, upload-time = "2026-12-17T14:06:16.304Z" },
 ]
 
 [[package]]
